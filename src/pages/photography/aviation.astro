@@ -83,7 +83,11 @@ const latest = spots.map((s) => s.date).sort().at(-1) ?? "";
 const sample = cards.some((c) => c.sample);
 // Airframes in a special livery (anything in the CSV's livery column).
 const specials = cards.filter((c) => c.livery).length;
-const galleryGroups = cards.map((c) => ({ key: c.key, title: c.registration, items: c.items }));
+// One sequence for the photo viewer, so its arrows carry on to the next
+// aircraft. The page script reorders it to match the filters and sorting.
+let next = 0;
+const firstPhoto = new Map(cards.map((c) => [c.key, (next += c.items.length) - c.items.length]));
+const galleryGroups = [{ key: "logbook", title: "Logbook", items: cards.flatMap((c) => c.items) }];
 const json = (v: unknown) => JSON.stringify(v).replace(/</g, "\\u003c");
 const searchText = (c: Card) =>
   [c.registration, c.registration.replace("-", ""), c.airline, c.iata, c.type, c.icao, c.family, c.name, c.livery]
@@ -230,12 +234,13 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, "");
                   data-date={c.latest}
                   data-search={searchText(c)}
                   data-special={c.livery ? "yes" : "no"}
+                  data-photos={c.items.length}
                 >
                   <a
                     class="av-photo ph-photo"
                     href={c.items[0].full}
-                    data-group={c.key}
-                    data-index="0"
+                    data-group="logbook"
+                    data-index={firstPhoto.get(c.key)}
                     aria-label={`Open photo of ${c.registration}`}
                   >
                     {c.livery && <span class="av-badge">Special livery</span>}
@@ -347,7 +352,29 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, "");
     );
 
     flip(cards, () => build(visible));
+    sequence();
     finish(visible);
+  }
+
+  // The viewer's sequence follows the cards on screen: arrows step through
+  // an aircraft's photos, then on to the next aircraft.
+  const logbook = ((window as any).__GALLERY__ ?? []).find((g: { key: string }) => g.key === "logbook");
+  const all = logbook ? [...logbook.items] : [];
+  const photosOf = new Map(
+    cards.map((c) => {
+      const from = Number(c.querySelector<HTMLElement>("[data-group]")?.dataset.index ?? 0);
+      return [c, all.slice(from, from + Number(c.dataset.photos ?? 1))];
+    }),
+  );
+  function sequence() {
+    if (!logbook) return;
+    const order: unknown[] = [];
+    root.querySelectorAll<HTMLElement>(".av-card").forEach((c) => {
+      const link = c.querySelector<HTMLElement>("[data-group]");
+      if (link) link.dataset.index = String(order.length);
+      order.push(...(photosOf.get(c) ?? []));
+    });
+    logbook.items.splice(0, logbook.items.length, ...order);
   }
 
   function build(visible: HTMLElement[]) {
