@@ -780,5 +780,133 @@
     "aperture": 4,
     "shutter": "1/2000",
     "iso": 100
+  },
+  "aviation/IMG_1870.jpg": {
+    "camera": "Canon EOS R8",
+    "lens": "RF70-200mm F4 L IS USM",
+    "focalLength": 200,
+    "aperture": 4.5,
+    "shutter": "1/1600",
+    "iso": 100
+  },
+  "aviation/IMG_1871.jpg": {
+    "camera": "Canon EOS R8",
+    "lens": "RF70-200mm F4 L IS USM",
+    "focalLength": 146,
+    "aperture": 7.1,
+    "shutter": "1/800",
+    "iso": 100
+  },
+  "aviation/IMG_1872.jpg": {
+    "camera": "Canon EOS R8",
+    "lens": "RF70-200mm F4 L IS USM",
+    "focalLength": 156,
+    "aperture": 4.5,
+    "shutter": "1/1600",
+    "iso": 100
+  },
+  "aviation/IMG_1873.jpg": {
+    "camera": "Canon EOS R8",
+    "lens": "RF70-200mm F4 L IS USM",
+    "focalLength": 100,
+    "aperture": 4.5,
+    "shutter": "1/1600",
+    "iso": 100
+  },
+  "aviation/IMG_1875.jpg": {
+    "camera": "Canon EOS R8",
+    "lens": "RF70-200mm F4 L IS USM",
+    "focalLength": 156,
+    "aperture": 4,
+    "shutter": "1/2000",
+    "iso": 100
+  },
+  "aviation/IMG_1877.jpg": {
+    "camera": "Canon EOS R8",
+    "lens": "RF70-200mm F4 L IS USM",
+    "focalLength": 91,
+    "aperture": 4,
+    "shutter": "1/2000",
+    "iso": 100
+  },
+  "aviation/IMG_1878.jpg": {
+    "camera": "Canon EOS R8",
+    "lens": "RF70-200mm F4 L IS USM",
+    "focalLength": 200,
+    "aperture": 4,
+    "shutter": "1/2000",
+    "iso": 100
+  },
+  "aviation/IMG_1881.jpg": {
+    "camera": "Canon EOS R8",
+    "lens": "RF70-200mm F4 L IS USM",
+    "focalLength": 148,
+    "aperture": 4,
+    "shutter": "1/2000",
+    "iso": 100
+  },
+  "aviation/IMG_1882.jpg": {
+    "camera": "Canon EOS R8",
+    "lens": "RF70-200mm F4 L IS USM",
+    "focalLength": 188,
+    "aperture": 4,
+    "shutter": "1/2000",
+    "iso": 100
+  },
+  "aviation/IMG_1885.jpg": {
+    "camera": "Canon EOS R8",
+    "lens": "RF70-200mm F4 L IS USM",
+    "focalLength": 100,
+    "aperture": 4,
+    "shutter": "1/2000",
+    "iso": 100
+  },
+  "aviation/IMG_1887.jpg": {
+    "camera": "Canon EOS R8",
+    "lens": "RF70-200mm F4 L IS USM",
+    "focalLength": 200,
+    "aperture": 4,
+    "shutter": "1/1600",
+    "iso": 100
+  },
+  "aviation/IMG_1888.jpg": {
+    "camera": "Canon EOS R8",
+    "lens": "RF70-200mm F4 L IS USM",
+    "focalLength": 141,
+    "aperture": 4,
+    "shutter": "1/1600",
+    "iso": 100
+  },
+  "aviation/IMG_1891.jpg": {
+    "camera": "Canon EOS R8",
+    "lens": "RF70-200mm F4 L IS USM",
+    "focalLength": 200,
+    "aperture": 4,
+    "shutter": "1/1600",
+    "iso": 100
+  },
+  "aviation/IMG_1893.jpg": {
+    "camera": "Canon EOS R8",
+    "lens": "RF70-200mm F4 L IS USM",
+    "focalLength": 200,
+    "aperture": 4,
+    "shutter": "1/1600",
+    "iso": 100
+  },
+  "aviation/IMG_1894.jpg": {
+    "camera": "Canon EOS R8",
+    "lens": "RF70-200mm F4 L IS USM",
+    "focalLength": 179,
+    "aperture": 4,
+    "shutter": "1/1600",
+    "iso": 100
+  },
+  "aviation/IMG_1899.jpg": {
+    "camera": "Canon EOS R8",
+    "lens": "RF70-200mm F4 L IS USM",
+    "focalLength": 89,
+    "aperture": 4,
+    "shutter": "1/1600",
+    "iso": 100
   }
 }
